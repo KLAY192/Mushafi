@@ -1,0 +1,423 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA000101 /* MushafiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000101 /* MushafiApp.swift */; };
+		AA000102 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000102 /* AppTheme.swift */; };
+		AA000103 /* QuranModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000103 /* QuranModels.swift */; };
+		AA000104 /* AdhkarModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000104 /* AdhkarModels.swift */; };
+		AA000105 /* PrayerModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000105 /* PrayerModels.swift */; };
+		AA000106 /* NotificationModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000106 /* NotificationModels.swift */; };
+		AA000107 /* QuranService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000107 /* QuranService.swift */; };
+		AA000108 /* AdhkarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000108 /* AdhkarService.swift */; };
+		AA000109 /* PrayerTimeCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000109 /* PrayerTimeCalculator.swift */; };
+		AA000110 /* LocationQiblaService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000110 /* LocationQiblaService.swift */; };
+		AA000111 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000111 /* NotificationService.swift */; };
+		AA000112 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000112 /* MainTabView.swift */; };
+		AA000113 /* QuranHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000113 /* QuranHomeView.swift */; };
+		AA000114 /* MushafReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000114 /* MushafReaderView.swift */; };
+		AA000115 /* AdhkarListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000115 /* AdhkarListView.swift */; };
+		AA000116 /* AdhkarDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000116 /* AdhkarDetailView.swift */; };
+		AA000117 /* PrayerTimesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000117 /* PrayerTimesView.swift */; };
+		AA000118 /* QiblaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000118 /* QiblaView.swift */; };
+		AA000119 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000119 /* SettingsView.swift */; };
+		AA000201 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB000201 /* Assets.xcassets */; };
+		AA000202 /* starter_quran.json in Resources */ = {isa = PBXBuildFile; fileRef = BB000202 /* starter_quran.json */; };
+		AA000203 /* adhan_alafasy.wav in Resources */ = {isa = PBXBuildFile; fileRef = BB000203 /* adhan_alafasy.wav */; };
+		AA000204 /* adhan_alimulla.wav in Resources */ = {isa = PBXBuildFile; fileRef = BB000204 /* adhan_alimulla.wav */; };
+		AA000205 /* adhan_alqatami.wav in Resources */ = {isa = PBXBuildFile; fileRef = BB000205 /* adhan_alqatami.wav */; };
+		AA000206 /* adhan_abdulbasit.wav in Resources */ = {isa = PBXBuildFile; fileRef = BB000206 /* adhan_abdulbasit.wav */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BB000001 /* Mushafi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Mushafi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB000101 /* MushafiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MushafiApp.swift; sourceTree = "<group>"; };
+		BB000102 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		BB000103 /* QuranModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuranModels.swift; sourceTree = "<group>"; };
+		BB000104 /* AdhkarModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdhkarModels.swift; sourceTree = "<group>"; };
+		BB000105 /* PrayerModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrayerModels.swift; sourceTree = "<group>"; };
+		BB000106 /* NotificationModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationModels.swift; sourceTree = "<group>"; };
+		BB000107 /* QuranService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuranService.swift; sourceTree = "<group>"; };
+		BB000108 /* AdhkarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdhkarService.swift; sourceTree = "<group>"; };
+		BB000109 /* PrayerTimeCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrayerTimeCalculator.swift; sourceTree = "<group>"; };
+		BB000110 /* LocationQiblaService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationQiblaService.swift; sourceTree = "<group>"; };
+		BB000111 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		BB000112 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		BB000113 /* QuranHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuranHomeView.swift; sourceTree = "<group>"; };
+		BB000114 /* MushafReaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MushafReaderView.swift; sourceTree = "<group>"; };
+		BB000115 /* AdhkarListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdhkarListView.swift; sourceTree = "<group>"; };
+		BB000116 /* AdhkarDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdhkarDetailView.swift; sourceTree = "<group>"; };
+		BB000117 /* PrayerTimesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrayerTimesView.swift; sourceTree = "<group>"; };
+		BB000118 /* QiblaView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QiblaView.swift; sourceTree = "<group>"; };
+		BB000119 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BB000201 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB000202 /* starter_quran.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = starter_quran.json; sourceTree = "<group>"; };
+		BB000203 /* adhan_alafasy.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = adhan_alafasy.wav; sourceTree = "<group>"; };
+		BB000204 /* adhan_alimulla.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = adhan_alimulla.wav; sourceTree = "<group>"; };
+		BB000205 /* adhan_alqatami.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = adhan_alqatami.wav; sourceTree = "<group>"; };
+		BB000206 /* adhan_abdulbasit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = adhan_abdulbasit.wav; sourceTree = "<group>"; };
+		BB000301 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CC000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DD000001 = {
+			isa = PBXGroup;
+			children = (
+				DD000002 /* Mushafi */,
+				DD000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DD000002 /* Mushafi */ = {
+			isa = PBXGroup;
+			children = (
+				BB000101 /* MushafiApp.swift */,
+				BB000301 /* Info.plist */,
+				BB000201 /* Assets.xcassets */,
+				DD000010 /* Theme */,
+				DD000011 /* Models */,
+				DD000012 /* Services */,
+				DD000013 /* Views */,
+				DD000014 /* Resources */,
+			);
+			path = Mushafi;
+			sourceTree = "<group>";
+		};
+		DD000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB000001 /* Mushafi.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DD000010 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				BB000102 /* AppTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		DD000011 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BB000103 /* QuranModels.swift */,
+				BB000104 /* AdhkarModels.swift */,
+				BB000105 /* PrayerModels.swift */,
+				BB000106 /* NotificationModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		DD000012 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BB000107 /* QuranService.swift */,
+				BB000108 /* AdhkarService.swift */,
+				BB000109 /* PrayerTimeCalculator.swift */,
+				BB000110 /* LocationQiblaService.swift */,
+				BB000111 /* NotificationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		DD000013 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BB000112 /* MainTabView.swift */,
+				DD000020 /* Quran */,
+				DD000021 /* Adhkar */,
+				DD000022 /* Prayer */,
+				DD000023 /* Qibla */,
+				DD000024 /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DD000014 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BB000202 /* starter_quran.json */,
+				DD000025 /* Sounds */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		DD000020 /* Quran */ = {
+			isa = PBXGroup;
+			children = (
+				BB000113 /* QuranHomeView.swift */,
+				BB000114 /* MushafReaderView.swift */,
+			);
+			path = Quran;
+			sourceTree = "<group>";
+		};
+		DD000021 /* Adhkar */ = {
+			isa = PBXGroup;
+			children = (
+				BB000115 /* AdhkarListView.swift */,
+				BB000116 /* AdhkarDetailView.swift */,
+			);
+			path = Adhkar;
+			sourceTree = "<group>";
+		};
+		DD000022 /* Prayer */ = {
+			isa = PBXGroup;
+			children = (
+				BB000117 /* PrayerTimesView.swift */,
+			);
+			path = Prayer;
+			sourceTree = "<group>";
+		};
+		DD000023 /* Qibla */ = {
+			isa = PBXGroup;
+			children = (
+				BB000118 /* QiblaView.swift */,
+			);
+			path = Qibla;
+			sourceTree = "<group>";
+		};
+		DD000024 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				BB000119 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		DD000025 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				BB000203 /* adhan_alafasy.wav */,
+				BB000204 /* adhan_alimulla.wav */,
+				BB000205 /* adhan_alqatami.wav */,
+				BB000206 /* adhan_abdulbasit.wav */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EE000001 /* Mushafi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF000002 /* Build configuration list for PBXNativeTarget "Mushafi" */;
+			buildPhases = (
+				CC000002 /* Sources */,
+				CC000001 /* Frameworks */,
+				CC000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Mushafi;
+			productName = Mushafi;
+			productReference = BB000001 /* Mushafi.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EE000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					EE000001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = FF000001 /* Build configuration list for PBXProject "Mushafi" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ar;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ar,
+				en,
+				Base,
+			);
+			mainGroup = DD000001;
+			productRefGroup = DD000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EE000001 /* Mushafi */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CC000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000201 /* Assets.xcassets in Resources */,
+				AA000202 /* starter_quran.json in Resources */,
+				AA000203 /* adhan_alafasy.wav in Resources */,
+				AA000204 /* adhan_alimulla.wav in Resources */,
+				AA000205 /* adhan_alqatami.wav in Resources */,
+				AA000206 /* adhan_abdulbasit.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CC000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000101 /* MushafiApp.swift in Sources */,
+				AA000102 /* AppTheme.swift in Sources */,
+				AA000103 /* QuranModels.swift in Sources */,
+				AA000104 /* AdhkarModels.swift in Sources */,
+				AA000105 /* PrayerModels.swift in Sources */,
+				AA000106 /* NotificationModels.swift in Sources */,
+				AA000107 /* QuranService.swift in Sources */,
+				AA000108 /* AdhkarService.swift in Sources */,
+				AA000109 /* PrayerTimeCalculator.swift in Sources */,
+				AA000110 /* LocationQiblaService.swift in Sources */,
+				AA000111 /* NotificationService.swift in Sources */,
+				AA000112 /* MainTabView.swift in Sources */,
+				AA000113 /* QuranHomeView.swift in Sources */,
+				AA000114 /* MushafReaderView.swift in Sources */,
+				AA000115 /* AdhkarListView.swift in Sources */,
+				AA000116 /* AdhkarDetailView.swift in Sources */,
+				AA000117 /* PrayerTimesView.swift in Sources */,
+				AA000118 /* QiblaView.swift in Sources */,
+				AA000119 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		GG000001 /* Debug */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		GG000002 /* Release */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		GG000003 /* Debug */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Mushafi/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mushafi.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		GG000004 /* Release */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Mushafi/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mushafi.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FF000001 /* Build configuration list for PBXProject "Mushafi" */ = {
+			isa = PBXConfigurationList;
+			buildConfigurations = (
+				GG000001 /* Debug */,
+				GG000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF000002 /* Build configuration list for PBXNativeTarget "Mushafi" */ = {
+			isa = PBXConfigurationList;
+			buildConfigurations = (
+				GG000003 /* Debug */,
+				GG000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EE000002 /* Project object */;
+}
